@@ -3,7 +3,26 @@
 
 **Live Demo:** https://house-prediction-model-1rtp.onrender.com/
 
-Predict house prices by analyzing **both images and tabular features**. This project demonstrates a production-ready ML system that combines deep learning (ResNet18) with gradient boosting (XGBoost) to deliver accurate, reliable predictions.
+Predict house prices by analyzing **both images and tabular features**. This project demonstrates a production-ready ML system that combines deep learning (ResNet18) with gradient boosting (XGBoost).
+
+---
+
+## 🔐 Model & Download
+
+This project requires a pre-trained model checkpoint to run inference locally: `models/best_model.pth`.
+
+- The repository currently contains the checkpoint in the `models/` folder (so anyone cloning can run it). To keep the default branch fast to browse, we recommend using Git LFS for future model artifacts. See `.gitattributes` for guidance.
+
+- Preferred download (Release asset):
+  - Download the model from the Release assets once available, or download directly from the raw file URL in this repository:
+    - Raw URL: https://raw.githubusercontent.com/Himan-stack/vision-price-net/main/models/best_model.pth
+
+- Verify checksum (recommended):
+  - sha256sum models/best_model.pth
+  - Expected: <SHA256_PLACEHOLDER>
+
+- If you prefer to host the model as a Release asset, I can create a Release draft and upload the asset on request.
+
 
 ---
 
@@ -65,7 +84,7 @@ House Image (224x224)
 | Linear Regression + Features | 0.76 | Underfitting | Nonlinear relationships exist |
 | **XGBoost Ensemble** | **0.88** | ✅ None | Sweet spot for this problem |
 
-**Key Insight:** Deep learning dominates with massive datasets. For 2,500–5,000 samples with mixed data types, tree-based ensembles are superior. This taught me the importance of **choosing algorithms based on data size, not hype**.
+**Key Insight:** Deep learning dominates with massive datasets. For 2,500–5,000 samples with mixed data types, tree-based ensembles are superior.
 
 ---
 
